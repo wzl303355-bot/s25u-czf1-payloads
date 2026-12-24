@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 3,
+  "payloads": [
+    {
+      "payloadId": "pa3q-S938USQUACZF1",
+      "displayName": "Galaxy S25 Ultra | S938USQUACZF1 | Kernel 6.6.98",
+      "models": [
+        "SM-S938U",
+        "SM-S938U1"
+      ],
+      "kernelVersions": [
+        "6.6.98"
+      ],
+      "exploit": {
+        "url": "https://raw.githubusercontent.com/wzl303355-bot/s25u-czf1-payloads/main/artifacts/pa3q-S938USQUACZF1/cve-2026-43499-app.so",
+        "size": 104128
+      },
+      "kernelsu": {
+        "url": "https://raw.githubusercontent.com/wzl303355-bot/s25u-czf1-payloads/main/kernelsu/ksud-czf1",
+        "size": 6307608
+      }
+    }
+  ]
+}
